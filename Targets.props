@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+
+  <PropertyGroup>
+    <TmplThisDir>$(MSBuildThisFileDirectory)</TmplThisDir>
+  </PropertyGroup>
+
+  <Import Project="$(TmplThisDir)WpfHelper\WpfHelper.props" />
+
+  <ItemGroup>
+    <Compile Include="$(TmplThisDir)Services\AbstractWindowService.cs" />
+    <Compile Include="$(TmplThisDir)Services\DialogSettings.cs" />
+    <Compile Include="$(TmplThisDir)Services\IWindowService.cs" />
+  </ItemGroup>
+
+</Project>
