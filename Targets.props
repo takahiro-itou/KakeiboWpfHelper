@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+
+  <PropertyGroup>
+    <TmplThisDir>$(MSBuildThisFileDirectory)</TmplThisDir>
+  </PropertyGroup>
+
+  <Import Project="$(TmplThisDir)WpfHelper\WpfHelper.props" />
+
+  <ItemGroup>
+  </ItemGroup>
+
+</Project>
