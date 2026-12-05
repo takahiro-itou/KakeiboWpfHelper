@@ -9,16 +9,16 @@
     <Nullable>enable</Nullable>
     <Platforms>x64;x86</Platforms>
     <RootNamespace>WpfHelper</RootNamespace>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFrameworks>
+      net48;
+    </TargetFrameworks>
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
   <Import Project="..\Props\OutputLibs.props" />
 
-  <ItemGroup>
-    <!--
-    <ProjectReference Include="..\Wrapper\Wrapper.Net80.vcxproj" />
-    -->
+  <ItemGroup Condition=" '$(TargetFramework)' == 'net48' ">
+    <ProjectReference Include="..\Wrapper\Wrapper.Net48.vcxproj" />
   </ItemGroup>
 
   <Import Project="Props\UsingNamespace.props" />
