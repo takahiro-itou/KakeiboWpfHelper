@@ -2,15 +2,15 @@
 <Project>
 
   <PropertyGroup>
-    <TmplThisDir>$(MSBuildThisFileDirectory)</TmplThisDir>
+    <KlThisDir>$(MSBuildThisFileDirectory)</KlThisDir>
   </PropertyGroup>
 
-  <Import Project="$(TmplThisDir)WpfHelper\WpfHelper.props" />
+  <Import Project="$(KlThisDir)WpfHelper\WpfHelper.props" />
 
   <ItemGroup>
-    <Compile Include="$(TmplThisDir)Services\AbstractWindowService.cs" />
-    <Compile Include="$(TmplThisDir)Services\DialogSettings.cs" />
-    <Compile Include="$(TmplThisDir)Services\IWindowService.cs" />
+    <Compile Include="$(KlThisDir)Services\AbstractWindowService.cs" />
+    <Compile Include="$(KlThisDir)Services\DialogSettings.cs" />
+    <Compile Include="$(KlThisDir)Services\IWindowService.cs" />
   </ItemGroup>
 
 </Project>
